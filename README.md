@@ -11,10 +11,7 @@ Ich bin Goddev Archer, unabhängiger Entwickler und Schüler der [Staatlichen Be
   </a>
 </p>
 
----
-## Neues aus der Schwäb'schen Küch:
-![Zeno Announcement](https://zeno-status-md-widgets-drab.vercel.app/api/announcement.svg)
----
+
 ~~~csharp
 using System;
 
